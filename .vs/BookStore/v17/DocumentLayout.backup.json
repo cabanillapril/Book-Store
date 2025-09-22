@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\BookStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form4.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form3.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form2.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form3.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form3.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|c:\\users\\lenovo\\source\\repos\\bookstore\\bookstore\\bookstore.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6EFB88D3-60FA-4664-B9BD-207EFCCDA954}|BookStore\\BookStore.vbproj|solutionrelative:bookstore\\bookstore.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form3.vb",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form3.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form3.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form3.vb",
+              "RelativeToolTip": "BookStore\\Form3.vb",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T08:43:52.22Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form2.vb",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form2.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form2.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form2.vb",
+              "RelativeToolTip": "BookStore\\Form2.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T08:48:43.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form4.vb",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form4.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form4.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form4.vb",
+              "RelativeToolTip": "BookStore\\Form4.vb",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T12:18:21.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form2.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form2.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form2.vb [Design]",
+              "RelativeToolTip": "BookStore\\Form2.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T08:09:36.522Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form3.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form3.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form3.vb [Design]",
+              "RelativeToolTip": "BookStore\\Form3.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T08:17:33.576Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form4.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form4.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form4.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form4.vb [Design]",
+              "RelativeToolTip": "BookStore\\Form4.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T12:17:18.8Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form3.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form3.Designer.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form3.Designer.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form3.Designer.vb",
+              "RelativeToolTip": "BookStore\\Form3.Designer.vb",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAYwAQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-08T06:19:03.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form1.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form1.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form1.vb [Design]",
+              "RelativeToolTip": "BookStore\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T07:11:55.443Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form1.vb",
+              "RelativeDocumentMoniker": "BookStore\\Form1.vb",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\Form1.vb",
+              "RelativeToolTip": "BookStore\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2024-12-07T07:48:34.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookStore",
+              "DocumentMoniker": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\BookStore.vbproj",
+              "RelativeDocumentMoniker": "BookStore\\BookStore.vbproj",
+              "ToolTip": "C:\\Users\\lenovo\\source\\repos\\BookStore\\BookStore\\BookStore.vbproj",
+              "RelativeToolTip": "BookStore\\BookStore.vbproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
+              "WhenOpened": "2024-12-08T06:13:21.687Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
